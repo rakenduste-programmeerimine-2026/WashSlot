@@ -1,5 +1,10 @@
 # WashSlot
 
+
+# Changes after client review:
+1. fixed light mode appearance
+2. email notification only for ended cycles
+
 ** Vercel Link: https://washslot-seven.vercel.app/
 
 A web app for residents who share a laundry room. It shows which machines are free, lets residents start a timed cycle, and lets them book a slot later today.
